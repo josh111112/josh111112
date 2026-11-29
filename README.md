@@ -62,7 +62,7 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 ## Recently Played on Spotify
 **Cowboys and Angels - Edit by George Michael**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1795850101.993419)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1795934880.962392)
 
 
 <!-- END_STATS -->
