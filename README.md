@@ -60,9 +60,9 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 - **Commits This Year:** 223
 
 ## Recently Played on Spotify
-**Cowboys and Angels - Edit by George Michael**
+**Jigsaw Falling Into Place by Radiohead**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1795934880.962392)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796023878.429503)
 
 
 <!-- END_STATS -->
