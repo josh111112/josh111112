@@ -57,12 +57,12 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 - **Public Repos:** 24
 - **Most Recent Repo:** apartment-finder
 - **Most Used Language:** Swift
-- **Commits This Year:** 223
+- **Commits This Year:** 227
 
 ## Recently Played on Spotify
-**Reunion by Korea Girl**
+**Don't Take the Night Away by Chris Rainbow**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796138705.66874)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796245355.002396)
 
 
 <!-- END_STATS -->
