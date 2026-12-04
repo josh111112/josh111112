@@ -60,9 +60,9 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 - **Commits This Year:** 227
 
 ## Recently Played on Spotify
-**Don't Take the Night Away by Chris Rainbow**
+**Doses & Mimosas (Vintage Culture & Zerky Remix) - Radio Edit by Vintage Culture**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796245355.002396)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796344943.309078)
 
 
 <!-- END_STATS -->
