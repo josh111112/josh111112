@@ -62,7 +62,7 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 ## Recently Played on Spotify
 **Nemo by Malcolm Todd**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796454218.574525)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796540003.514884)
 
 
 <!-- END_STATS -->
