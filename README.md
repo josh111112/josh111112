@@ -60,9 +60,9 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 - **Commits This Year:** 227
 
 ## Recently Played on Spotify
-**Nemo by Malcolm Todd**
+**the perfect pair by beabadoobee**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796540003.514884)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796628373.917866)
 
 
 <!-- END_STATS -->
