@@ -60,9 +60,9 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 - **Commits This Year:** 227
 
 ## Recently Played on Spotify
-**the perfect pair by beabadoobee**
+**Slow Burner by Interplanetary Criminal**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796628373.917866)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796726048.331873)
 
 
 <!-- END_STATS -->
