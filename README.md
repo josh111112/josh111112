@@ -60,9 +60,9 @@ I am a developer that loves engineering stuff and learning new things! In my fre
 - **Commits This Year:** 227
 
 ## Recently Played on Spotify
-**Slow Burner by Interplanetary Criminal**
+**Cowboys and Angels - Edit by George Michael**
 
-![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796726048.331873)
+![My ascii art](https://github.com/josh111112/josh111112/blob/main/temp.png?raw=true&v=1796813109.544629)
 
 
 <!-- END_STATS -->
